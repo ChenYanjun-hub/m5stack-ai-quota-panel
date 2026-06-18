@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updated_at": null,
+  "claude": {
+    "label": "Claude Code",
+    "source": "not_configured",
+    "updated_at": null,
+    "remaining_5h_pct": null,
+    "used_5h_pct": null,
+    "reset_5h_at": null,
+    "remaining_7d_pct": null,
+    "used_7d_pct": null,
+    "reset_7d_at": null,
+    "note": "Configure a machine-readable quota source."
+  },
+  "codex": {
+    "label": "Codex",
+    "source": "manual",
+    "updated_at": null,
+    "remaining_5h_pct": null,
+    "used_5h_pct": null,
+    "reset_5h_at": null,
+    "remaining_7d_pct": null,
+    "used_7d_pct": null,
+    "reset_7d_at": null,
+    "note": "Codex quota is manual until a stable readable source is available."
+  }
+}

@@ -1,0 +1,12 @@
+build/
+managed_components/
+components/
+sdkconfig
+sdkconfig.old
+.DS_Store
+
+# Local development secrets
+firmware/app_ai_quota/dev_wifi_credentials.local.h
+
+# Runtime state
+bridge/state/quota.json
